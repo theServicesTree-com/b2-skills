@@ -1,0 +1,11 @@
+# KPI set for the vertical-marketplace playbook.
+# Input keys are raw counts. They are cumulative: record the current total, not the change.
+# Ratio keys are derived from two inputs and never recorded directly.
+kpis:
+  - {key: listings_submitted, label: Listings submitted, unit: count}
+  - {key: listings_published, label: Listings live, unit: count}
+  - {key: seller_leads, label: Seller leads, unit: count}
+  - {key: buyer_enquiries, label: Buyer enquiries, unit: count}
+  - {key: buyers_registered, label: Buyers registered, unit: count}
+  - {key: views, label: Listing views, unit: count}
+  - {key: enquiry_rate, label: Enquiry rate, unit: percent, kind: ratio, num: buyer_enquiries, den: views}

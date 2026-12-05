@@ -1,0 +1,19 @@
+{
+  "name": "founder-studio",
+  "version": "1.0.0",
+  "description": "Venture-building skills: generate services business ideas, validate a campaign against evidence, check fit with investor theses, and run founder quarterly reviews.",
+  "author": {
+    "name": "TheServicesTree.com / B²",
+    "url": "https://runb2.com"
+  },
+  "homepage": "https://github.com/theServicesTree-com/b2-skills/tree/main/plugins/founder-studio",
+  "repository": "https://github.com/theServicesTree-com/b2-skills",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "startups",
+    "venture-building",
+    "founders",
+    "validation",
+    "ideation"
+  ]
+}

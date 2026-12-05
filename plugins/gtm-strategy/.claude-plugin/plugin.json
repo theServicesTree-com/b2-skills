@@ -1,0 +1,19 @@
+{
+  "name": "gtm-strategy",
+  "version": "1.0.0",
+  "description": "Go-to-market strategy and tactic playbooks: offer design, tripwire offers, lead magnets, PMF variations, thought leadership, newsjacking and more.",
+  "author": {
+    "name": "TheServicesTree.com / B²",
+    "url": "https://runb2.com"
+  },
+  "homepage": "https://github.com/theServicesTree-com/b2-skills/tree/main/plugins/gtm-strategy",
+  "repository": "https://github.com/theServicesTree-com/b2-skills",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "marketing",
+    "strategy",
+    "go-to-market",
+    "positioning",
+    "playbooks"
+  ]
+}

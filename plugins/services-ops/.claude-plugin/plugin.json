@@ -1,0 +1,19 @@
+{
+  "name": "services-ops",
+  "version": "1.0.0",
+  "description": "Running a services firm: hiring (JDs, CV evaluation, shortlisting, HR letters, HR health check) and governance (scouting acquisition targets, deal close, exit prep, backlog value scoring).",
+  "author": {
+    "name": "TheServicesTree.com / B²",
+    "url": "https://runb2.com"
+  },
+  "homepage": "https://github.com/theServicesTree-com/b2-skills/tree/main/plugins/services-ops",
+  "repository": "https://github.com/theServicesTree-com/b2-skills",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "operations",
+    "hr",
+    "recruiting",
+    "governance",
+    "private-equity"
+  ]
+}

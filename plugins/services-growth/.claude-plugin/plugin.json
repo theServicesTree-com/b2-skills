@@ -1,0 +1,19 @@
+{
+  "name": "services-growth",
+  "version": "1.0.0",
+  "description": "Growth tasks for a services firm: package expertise as a defined offer, write campaign briefs and press releases, sharpen LinkedIn, and build decks, sites and lead magnets.",
+  "author": {
+    "name": "TheServicesTree.com / B²",
+    "url": "https://runb2.com"
+  },
+  "homepage": "https://github.com/theServicesTree-com/b2-skills/tree/main/plugins/services-growth",
+  "repository": "https://github.com/theServicesTree-com/b2-skills",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "marketing",
+    "sales",
+    "productized-services",
+    "linkedin",
+    "content"
+  ]
+}

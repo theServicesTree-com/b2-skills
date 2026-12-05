@@ -1,0 +1,19 @@
+{
+  "name": "gtm-channels",
+  "version": "1.0.0",
+  "description": "Go-to-market channel playbooks for services businesses: email, LinkedIn, referrals, partnerships, events, SEO, newsletters and more. Each one covers setup, running, measuring and follow-up.",
+  "author": {
+    "name": "TheServicesTree.com / B²",
+    "url": "https://runb2.com"
+  },
+  "homepage": "https://github.com/theServicesTree-com/b2-skills/tree/main/plugins/gtm-channels",
+  "repository": "https://github.com/theServicesTree-com/b2-skills",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "marketing",
+    "sales",
+    "go-to-market",
+    "lead-generation",
+    "playbooks"
+  ]
+}

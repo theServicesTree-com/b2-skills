@@ -1,0 +1,108 @@
+{
+  "name": "b2-skills",
+  "owner": {
+    "name": "TheServicesTree.com / B²",
+    "url": "https://runb2.com"
+  },
+  "metadata": {
+    "description": "Agent skills for running an AI-enabled services business, published by B² (TheServicesTree.com).",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "gtm-channels",
+      "source": "./plugins/gtm-channels",
+      "description": "Go-to-market channel playbooks for services businesses: email, LinkedIn, referrals, partnerships, events, SEO, newsletters and more. Each one covers setup, running, measuring and follow-up.",
+      "version": "1.0.0",
+      "author": {
+        "name": "TheServicesTree.com / B²",
+        "url": "https://runb2.com"
+      },
+      "license": "CC-BY-4.0",
+      "keywords": [
+        "marketing",
+        "sales",
+        "go-to-market",
+        "lead-generation",
+        "playbooks"
+      ],
+      "category": "marketing"
+    },
+    {
+      "name": "gtm-strategy",
+      "source": "./plugins/gtm-strategy",
+      "description": "Go-to-market strategy and tactic playbooks: offer design, tripwire offers, lead magnets, PMF variations, thought leadership, newsjacking and more.",
+      "version": "1.0.0",
+      "author": {
+        "name": "TheServicesTree.com / B²",
+        "url": "https://runb2.com"
+      },
+      "license": "CC-BY-4.0",
+      "keywords": [
+        "marketing",
+        "strategy",
+        "go-to-market",
+        "positioning",
+        "playbooks"
+      ],
+      "category": "marketing"
+    },
+    {
+      "name": "services-growth",
+      "source": "./plugins/services-growth",
+      "description": "Growth tasks for a services firm: package expertise as a defined offer, write campaign briefs and press releases, sharpen LinkedIn, and build decks, sites and lead magnets.",
+      "version": "1.0.0",
+      "author": {
+        "name": "TheServicesTree.com / B²",
+        "url": "https://runb2.com"
+      },
+      "license": "CC-BY-4.0",
+      "keywords": [
+        "marketing",
+        "sales",
+        "productized-services",
+        "linkedin",
+        "content"
+      ],
+      "category": "marketing"
+    },
+    {
+      "name": "founder-studio",
+      "source": "./plugins/founder-studio",
+      "description": "Venture-building skills: generate services business ideas, validate a campaign against evidence, check fit with investor theses, and run founder quarterly reviews.",
+      "version": "1.0.0",
+      "author": {
+        "name": "TheServicesTree.com / B²",
+        "url": "https://runb2.com"
+      },
+      "license": "CC-BY-4.0",
+      "keywords": [
+        "startups",
+        "venture-building",
+        "founders",
+        "validation",
+        "ideation"
+      ],
+      "category": "startups"
+    },
+    {
+      "name": "services-ops",
+      "source": "./plugins/services-ops",
+      "description": "Running a services firm: hiring (JDs, CV evaluation, shortlisting, HR letters, HR health check) and governance (scouting acquisition targets, deal close, exit prep, backlog value scoring).",
+      "version": "1.0.0",
+      "author": {
+        "name": "TheServicesTree.com / B²",
+        "url": "https://runb2.com"
+      },
+      "license": "CC-BY-4.0",
+      "keywords": [
+        "operations",
+        "hr",
+        "recruiting",
+        "governance",
+        "private-equity"
+      ],
+      "category": "operations"
+    }
+  ]
+}
